@@ -20,7 +20,7 @@ A Chrome extension that automatically enables RTL (Right-to-Left) text direction
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/yourusername/notebooklm-rtl.git
+   git clone https://github.com/Grozental11/notebooklm-rtl.git
    ```
 
 2. Open Chrome and navigate to `chrome://extensions/`
